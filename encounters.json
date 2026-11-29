@@ -5514,8 +5514,8 @@
       "name": "European Polecat",
       "prompt": "You spot something that resembles a fisher cat, covered in vibrant colours. It seems to yell out into the echo of the valley, hoping to hear back from its peers. Looks like it got separated.",
       "options": {
-        "Join in and howl!": ["+1 SC|imgsc|(<5000 SC)//+1 SQ|imgsq//+1 Wealden Amber|imgwealdenamber"],
-        "Ambush!": ["+1 SC|imgsc|(<5000 SC)//+1 SQ|imgsq//+1 Wealden Amber|imgwealdenamber","+1 SQ|imgsq//+1 Wealden Amber|imgwealdenamber|(>5000 SC)","+1 SQ|imgsq"]
+        "Join in and howl!": ["+1 SQ|imgsq//+1% energy"],
+        "Ambush!": ["+1 SC|imgsc|(<5000 SC)//+1 SQ|imgsq//+1 Wealden Amber|imgwealdenamber","+1 SQ|imgsq//+1 Wealden Amber|imgwealdenamber|(>5000 SC)"]
       }
     },
     "europeanrabbit/co_europeanrabbit": {
@@ -5795,7 +5795,7 @@
       "name": "White Stork",
       "prompt": "A tall, graceful bird is standing ahead of you on one leg, relaxed and unaware of your presence. It reminds you of a heron, but the scent is wrong, and you feel uneasy as you study it.",
       "options": {
-        "Attack": ["+1 SQ|imgsq//+15% energy","+1 SQ|imgsq//+15% hunger","+1 SQ|imgsq"]
+        "Attack": ["+1 SQ|imgsq//+15% hunger","+1 SQ|imgsq"]
       }
     },
     "wolfpups/co_wolfpups": {
@@ -6274,8 +6274,8 @@
         "Ask About Lowen": ["+1 quest progress for Coigreach storyline"]
       }
     },
-    "lieaboutherbs/november_lieaboutherbs": {
-      "name": "Lie About Herbs",
+    "herbsarepoison/lieaboutherbs/november_lieaboutherbs": {
+      "name": "Herbs Are Poison",
       "options": {
         "Herbs Are Poison": ["+1 quest progress for Coigreach storyline"]
       }
