@@ -6056,7 +6056,7 @@
       "name": "Quarreling Wolves",
       "prompt": "The loud noise of a quarrel stops you. Two wolves up ahead are snarling and fighting aggressively over something. It's worth checking, but you have to be careful!",
       "options": {
-        "Dig": ["+1 Trinket Piece|imgtrinketpiece1|*","No result"]
+        "Try to remain undetected": ["+1 Trinket Piece|imgtrinketpiece1|*","No result"]
       },
       "notes": [
         "*@details1"
