@@ -5865,7 +5865,7 @@
       ]
     },
     "clawmarkslog/co_clawmarkslog": {
-      "name": "Claw Marks on Log",
+      "name": "Strange Log",
       "prompt": "Small claw lines mark the place under a fallen log, where something small but supposedly stubborn seems to have tried to get something out. Your paws are bigger and stronger...",
       "options": {
         "Dig under the log": ["+1 Trinket Piece|imgtrinketpiece1|*","No result"]
@@ -5965,7 +5965,7 @@
       "name": "Animal Remains",
       "prompt": "The smell of fresh meat lures you to this spot. When you appear, there's nothing left to even try and eat, but you feel dizzy in this place. Something's not right - could this be a sign?",
       "options": {
-        "Check the Spot": ["+1 Trinket Piece|imgtrinketpiece1|*","No result"]
+        "Check the spot": ["+1 Trinket Piece|imgtrinketpiece1|*","No result"]
       },
       "notes": [
         "*@details1"
@@ -6044,6 +6044,19 @@
       "prompt": "This pile of rocks caught your attention. You've seen similar structures many times before, but there is something different about this particular one. Perhaps you should check it out.",
       "options": {
         "Destroy the pile": ["+1 Trinket Piece|imgtrinketpiece1|*","No result"]
+      },
+      "notes": [
+        "*@details1"
+      ],
+      "details": [
+        "The Trinket Piece you receive is used to complete a puzzle in the Coigreach storyline."
+      ]
+    },
+    "quarrelingwolves/co_quarrelingwolves": {
+      "name": "Quarreling Wolves",
+      "prompt": "The loud noise of a quarrel stops you. Two wolves up ahead are snarling and fighting aggressively over something. It's worth checking, but you have to be careful!",
+      "options": {
+        "Dig": ["+1 Trinket Piece|imgtrinketpiece1|*","No result"]
       },
       "notes": [
         "*@details1"
