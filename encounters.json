@@ -2688,7 +2688,7 @@
       "prompt": "It's not unusual that crows are curious about everything, but this one is starting to cross the line of your patience. You try your best to ignore the bird, but it won't stop flying around you, sitting on your head, and making noises. That's enough!",
       "options": {
         "Growl": ["+1 LT|imglt//+1 Essence-Covered Feather|imgessencecoveredfeather"],
-        "Chase": ["+1 LT|imglt//+5 HP"]
+        "Chase": ["+1 LT|imglt//+1 Glowing Spores|imgglowingspores","+1 LT|imglt//+5 HP"]
       }
     },
     "cnithariancuckoo": {
@@ -3073,7 +3073,7 @@
       "name": "Growth Armadillo",
       "prompt": "An Armadillo is waddling through the forest. You spot massive growths on its back. It looks like a microforest for insects travelling through a glowing universe.",
       "options": {
-        "Take a Bite": ["+2 SC|imgsc|(<5000 SC)//+1 LT|imglt","+1 LT|imglt"]
+        "Take A Bite": ["+2 SC|imgsc|(<5000 SC)//+1 LT|imglt","+1 LT|imglt"]
       }
     },
     "growthcollaredpeccary": {
@@ -3213,7 +3213,7 @@
       "name": "Ice Raccoon",
       "prompt": "A spiky-looking Ice Raccoon chatters its teeth at you, asking if you're looking for something. It's not a threat, the critter is just very cold!",
       "options": {
-        "Offer 3 x Chicken Eggs": ["+1 LT|imglt//+1 Muskox Calf Carcass|imgmuskoxcalfcarcass"],
+        "Offer 3 x Chicken Egg": ["+1 LT|imglt//+1 Muskox Calf Carcass|imgmuskoxcalfcarcass"],
         "Offer 20 SC": ["+1 LT|imglt//+10% energy//+10 HP"],
         "Offer Acorn": ["+1 LT|imglt//+1 Pherris Rolling Ball|imgpherrisrollingball"]
       }
@@ -3257,7 +3257,7 @@
       "name": "Knoll Raccoon",
       "prompt": "You almost stepped on a clump of moving grass! It's a Knoll Raccoon, overgrowth with grass to blend in with its surroundings. It asks if you were looking for something in the grass.",
       "options": {
-        "Offer 3 x Quail Carcasses": ["+1 LT|imglt//+1 Horse Carcass|imghorsecarcass"],
+        "Offer 3 x Quail Carcass": ["+1 LT|imglt//+1 Horse Carcass|imghorsecarcass"],
         "Offer 20 SC": ["+1 LT|imglt//+10% energy//+10 HP"],
         "Offer Acorn": ["+1 LT|imglt//+1 Cnitharian Tuggy Tendril|imgcnithariantuggytendril"]
       }
