@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name        Wolvhelper Pack: Wolvden Userscripts
 // @namespace   https://github.com/Kaztaztrophe/Wolvhelper
-// @version     2.0.4
+// @version     2.0.5
 // @author      Kaztaztrophe
 // @description Wolvden userscript package with customizable settings panel to configure active mods
 // @match       https://www.wolvden.com/*
@@ -16,7 +16,7 @@
 (function () {
   'use strict';
 
-  const SCRIPT_VERSION = '2.0.4';
+  const SCRIPT_VERSION = '2.0.5';
   const CACHE_KEY = 'wolvhelper_pack_cache';
   const SETTINGS_KEY = 'wolvhelper_pack_settings';
   const CACHE_SCHEMA = 7; // Bumped when shape of JSON files change
@@ -695,9 +695,15 @@
     };
   }
 
+  function extractBackgroundUrl(selector) {
+    const rawStyle = document.querySelector(selector)?.style?.backgroundImage || '';
+    const match = rawStyle.match(/url\(['"]?([^'")]+)['"]?\)/i);
+    return match ? match[1] : '';
+  }
+
   function getExploreImageUrl() {
-    const foregroundImage = document.querySelector('#explore-foreground')?.style.backgroundImage || '';
-    const weatherImage = document.querySelector('#explore-weather')?.style.backgroundImage || '';
+    const foregroundImage = extractBackgroundUrl('#explore-foreground');
+    const weatherImage = extractBackgroundUrl('#explore-weather');
     if (
       weatherImage &&
       !/\/weather\//i.test(weatherImage) &&
@@ -708,7 +714,7 @@
     if (foregroundImage && !/\/(?:blank|hiddenart)\.(?:png|jpg|jpeg|webp)/i.test(foregroundImage)) {
       return foregroundImage;
     }
-    return document.querySelector('#explore-middleground')?.style.backgroundImage || foregroundImage;
+    return extractBackgroundUrl('#explore-middleground') || foregroundImage;
   }
 
   function findEncounterByImage() {
@@ -731,10 +737,16 @@
     return entry ? { id: entry.id, subId: entry.subId, matchId: entry.matchId, index: entry.index, data: getResolvedEncounterData(entry.id) } : null;
   }
 
-  function findEncounterIdFromAction(action) {
+  function isEnemyBattlePrompt(output = document.querySelector('#explore-output')) {
+    return getExploreParagraphs(output).some(text =>
+      /^Oh no!\s*A level\s+\d+\s+(?:corrupted\s+)?enemy\b/i.test(text)
+    );
+  }
+
+  function findEncounterIdFromAction(action, output = document.querySelector('#explore-output')) {
     if (!action || encounterIdLookup.length === 0) return null;
     const lowerUrl = getExploreImageUrl().toLowerCase();
-    const isEnemyUrl = lowerUrl.includes('/enemies/');
+    const isEnemyUrl = lowerUrl.includes('/enemies/') || isEnemyBattlePrompt(output);
     const rawAction = action.toLowerCase();
     const actionTokens = rawAction.split(/[^a-z0-9]+/).filter(Boolean);
     const normalizedAction = normalizeText(rawAction);
@@ -790,7 +802,7 @@
     if (promptMatch) addEncounterEntry(promptMatch);
     const buttons = output.querySelectorAll('button');
     for (const button of buttons) {
-      const actionEntry = findEncounterIdFromAction(button.dataset.action);
+      const actionEntry = findEncounterIdFromAction(button.dataset.action, output);
       if (actionEntry) addEncounterEntry(actionEntry);
     }
     if (activeEncounterId && encounterDatabase.encounters[activeEncounterId]) {
