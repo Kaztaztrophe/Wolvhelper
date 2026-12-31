@@ -2001,10 +2001,10 @@
       "name": "Recipe Raccoon Merchant",
       "prompt": "You spot a feathery-looking raccoon merchant with a bunch of scrolls! It looks like like this charming lady was just getting ready to move to another spot - but before she does, she's offering you a quick trade - a lucky dip into her pouches, or a guaranteed recipe! Hmm...",
       "options": {
-        "Gamble 10 Acorns": ["+1 random raccon merchant recipe*"],
-        "Gamble 4 Acorns": ["+1 random raccon merchant recipe*","No result"],
-        "Gamble 1 Acorn": ["+1 random raccon merchant recipe*","No result"],
-        "Just looking": ["???"]
+        "Gamble 10 Acorns": ["+1 random raccoon merchant recipe*"],
+        "Gamble 4 Acorns": ["+1 random raccoon merchant recipe*","No result"],
+        "Gamble 1 Acorn": ["+1 random raccoon merchant recipe*","No result"],
+        "Just looking": ["+1 Small Bird Meat|imgsmallbirdmeat"]
       },
       "notes": [
         "*@poolreciperaccoonmerchant"
