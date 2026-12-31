@@ -2002,8 +2002,8 @@
       "prompt": "You spot a feathery-looking raccoon merchant with a bunch of scrolls! It looks like like this charming lady was just getting ready to move to another spot - but before she does, she's offering you a quick trade - a lucky dip into her pouches, or a guaranteed recipe! Hmm...",
       "options": {
         "Gamble 10 Acorns": ["+1 random raccoon merchant recipe*"],
-        "Gamble 4 Acorns": ["+1 random raccoon merchant recipe*","+10% energy","No result"],
-        "Gamble 1 Acorn": ["+1 random raccoon merchant recipe*","+3% energy","No result"],
+        "Gamble 4 Acorns": ["+1 random raccoon merchant recipe*","+1 Sausage|imgsausage","+10% energy","No result"],
+        "Gamble 1 Acorn": ["+1 random raccoon merchant recipe*","+1 Blubber|imgblubber","+1 Bone|imgbone","+3% energy","No result"],
         "Just looking": ["+1 Small Bird Meat|imgsmallbirdmeat"]
       },
       "notes": [
